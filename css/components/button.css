@@ -1,0 +1,10 @@
+
+}
+.btn-start {
+  background-color: #6D5DF0; /* Couleur du fond */
+  color: white;              /* Couleur du texte */
+  padding: 10px 20px;        /* Donne du volume */
+  border-radius: 4px;        /* Arrondit les angles */
+  text-decoration: none;
+  display: inline-block;
+}

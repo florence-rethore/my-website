@@ -1,0 +1,23 @@
+
+.banner {
+  background-image: url('../../images/background.jpg');
+  height: 100vh; /* Pour que la bannière prenne toute la hauteur de l'écran */
+  background-size: cover;
+  display: flex;
+  flex-direction: column; /* Aligne les éléments verticalement */
+  justify-content: center; /* Centre verticalement */
+  align-items: center; /* Centre horizontalement */
+  text-align: center;
+  color: white;
+}
+
+.banner h1{
+	font-size:50px;
+}
+
+.banner h2{
+	font-size:30px;
+	font-weight:lighter;
+	opacity:0.8;
+	margin-bottom:40px;
+}

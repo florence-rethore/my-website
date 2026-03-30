@@ -1,0 +1,20 @@
+.cards{
+	display:flex;
+	flex-wrap:wrap;
+}
+.cards {
+  display: flex;
+  justify-content: center; /* Centre les cartes horizontalement */
+  gap: 20px; /* Ajoute de l'espace entre les cartes */
+  padding: 50px 0;
+}
+.card img{
+	width:150px;
+	border-radius:6px;
+}
+
+.card h3{
+	flex-grow:1;
+	padding-left:20px;
+	font-size:24px;
+}
